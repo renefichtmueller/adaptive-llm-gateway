@@ -1,0 +1,4 @@
+# False positives (rule curl-auth-user): documentation examples using
+# api.target.example.com in a since-deleted skill file, still present in history.
+edf101c3405a96f9bab478144f46c121dbf52569:.claude/skills/testing-api-security-with-owasp-top-10/SKILL.md:curl-auth-user:60
+edf101c3405a96f9bab478144f46c121dbf52569:.claude/skills/testing-api-security-with-owasp-top-10/SKILL.md:curl-auth-user:100
